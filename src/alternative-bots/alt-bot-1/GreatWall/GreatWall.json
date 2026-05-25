@@ -1,0 +1,10 @@
+{
+  "name": "GreatWall",
+  "version": "1.0",
+  "authors": ["Ribka", "Erlin", "Bela"],
+  "description": "Bergerak mengikuti dinding arena, mengunci musuh yang terdeteksi radar, menembak dengan prediksi arah musuh agar lebih akurat, serta menghindar dengan cepat sambil tetap berada dekat dinding arena.",
+  "homepage": "",
+  "countryCodes": ["us", "dk"],
+  "platform": ".Net 10.0",
+  "programmingLang": "C# 10.0"
+}

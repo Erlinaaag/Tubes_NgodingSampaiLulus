@@ -1,0 +1,10 @@
+{
+  "name": "GreedyGodBot",
+  "version": "1.0",
+  "authors": ["Bela", "Erlin", "Ribka"],
+  "description": "Bot adaptif yang menggabungkan serangan agresif, predictive targeting, dan gerakan menghindar.",
+  "homepage": "",
+  "countryCodes": ["us", "dk"],
+  "platform": ".Net 10.0",
+  "programmingLang": "C# 10.0"
+}

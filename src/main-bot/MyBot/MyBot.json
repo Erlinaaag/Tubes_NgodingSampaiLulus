@@ -1,0 +1,10 @@
+{
+  "name": "MyBot",
+  "version": "1.0",
+  "authors": ["Erlin"],
+  "description": "Moves to a corner, then swings the gun back and forth. If it dies, it tries a new corner in the next round.",
+  "homepage": "",
+  "countryCodes": ["id"],
+  "platform": ".Net 10.0",
+  "programmingLang": "C# 10.0"
+}

@@ -1,0 +1,65 @@
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.csproj.AssemblyReference.cache
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.AssemblyInfoInputs.cache
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.AssemblyInfo.cs
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.csproj.CoreCompileInputs.cache
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.exe
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.deps.json
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.runtimeconfig.json
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.pdb
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Build.Locator.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\Robocode.TankRoyale.BotApi.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\SVG.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\System.Drawing.Common.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\bin\Debug\net10.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\GreedyGo.6C61E279.Up2Date
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\refint\GreedyGodBot.dll
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.pdb
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.genruntimeconfig.cache
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net10.0\ref\GreedyGodBot.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.exe
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.deps.json
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.runtimeconfig.json
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\GreedyGodBot.pdb
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Build.Locator.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\Robocode.TankRoyale.BotApi.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\SVG.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\System.Drawing.Common.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\bin\Debug\net10.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.csproj.AssemblyReference.cache
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.AssemblyInfoInputs.cache
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.AssemblyInfo.cs
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.csproj.CoreCompileInputs.cache
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.sourcelink.json
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGo.6C61E279.Up2Date
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\refint\GreedyGodBot.dll
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.pdb
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\GreedyGodBot.genruntimeconfig.cache
+C:\Users\ERLIN AGESTI RISADI\Documents\Tubes_Ngoding-Sampai-Lulus\src\main-bot\GreedyGodBot\obj\Debug\net10.0\ref\GreedyGodBot.dll

@@ -1,0 +1,5 @@
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net8.0\GreedyGodBot.csproj.AssemblyReference.cache
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net8.0\GreedyGodBot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net8.0\GreedyGodBot.AssemblyInfoInputs.cache
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net8.0\GreedyGodBot.AssemblyInfo.cs
+C:\Users\belac\Downloads\tubes1-if2211-starter-pack-1.0\tubes1-if2211-starter-pack-1.0\sample-bots-csharp-0.30.0\GreedyGodBot\obj\Debug\net8.0\GreedyGodBot.csproj.CoreCompileInputs.cache

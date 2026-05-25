@@ -1,0 +1,10 @@
+{
+  "name": "DamageDealerBot",
+  "version": "1.0",
+  "authors": ["Erlin", "Ribka", "Bela"],
+  "description": "Bot agresif yang berfokus menghasilkan damage besar melalui serangan prediktif dan pergerakan orbit.",
+  "homepage": "",
+  "countryCodes": ["us", "dk"],
+  "platform": ".Net 10.0",
+  "programmingLang": "C# 10.0"
+}
