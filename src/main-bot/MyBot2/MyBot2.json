@@ -1,0 +1,10 @@
+{
+  "name": "MyBot2",
+  "version": "1.0",
+  "authors": ["Ribka", "Erlin", "Bela Citra"],
+  "description": "Bot berbasis akurasi yang menggunakan radar lock dan predictive aiming untuk meningkatkan ketepatan tembakan.",
+  "homepage": "",
+  "countryCodes": ["us", "dk"],
+  "platform": ".Net 10.0",
+  "programmingLang": "C# 10.0"
+}
